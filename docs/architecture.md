@@ -4,6 +4,11 @@
 
 Single-page admin app for managing per-user vendor spend access (departments, vendor includes/denies), served at `/admin/vendors/`. No backend service — all data flows through the shared agent service API (`/agent/api/`).
 
+## Cursor Rules
+
+Workspace-level Cursor rule coverage and `alwaysApply` settings are tracked in
+`../haderach-platform/docs/cursor-rule-matrix.md`.
+
 ```
 Browser
   │
